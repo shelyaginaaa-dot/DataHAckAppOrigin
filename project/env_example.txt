@@ -1,0 +1,27 @@
+# Пример конфигурации для торгового бота
+# Скопируйте этот файл в .env и заполните своими ключами
+
+# OpenAI API (если используете OpenAI)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# GigaChat API (рекомендуется для России)
+# Получите ключи в https://developers.sber.ru/portal/products/gigachat
+GIGACHAT_AUTH_KEY=your_authorization_key_here
+GIGACHAT_CLIENT_ID=your_client_id_here
+GIGACHAT_CLIENT_SECRET=your_client_secret_here
+
+# HuggingFace API (опционально)
+HUGGINGFACE_API_KEY=your_huggingface_api_key_here
+
+# Настройки MCP-сервера
+MCP_SERVER_URL=http://localhost:8000
+
+# Настройки GUI
+GUI_THEME=dark
+GUI_WINDOW_WIDTH=800
+GUI_WINDOW_HEIGHT=600
+
+# Настройки торговли
+DEFAULT_CURRENCY=RUB
+MIN_ORDER_SIZE=0.001
+MAX_ORDER_SIZE=1000.0

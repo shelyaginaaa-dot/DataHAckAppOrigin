@@ -1,0 +1,215 @@
+ABRD@MISX	АбрауДюрсо
+AFKS@MISX	Система ао
+AFLT@MISX	Аэрофлот
+AKRN@MISX	Акрон
+ALRS@MISX	АЛРОСА ао
+AMEZ@MISX	АшинскийМЗ
+APTK@MISX	Аптеки36и6
+AQUA@MISX	ИНАРКТИКА
+ARSA@MISX	Арсагера
+ASSB@MISX	АстрЭнСб
+AVAN@MISX	Авангрд-ао
+BANE@MISX	Башнефт ао
+BANEP@MISX	Башнефт ап
+BELU@MISX	НоваБев ао
+BISVP@MISX	БашИнСв ап
+BLNG@MISX	Белон ао
+BRZL@MISX	БурЗолото
+BSPB@MISX	БСП ао
+BSPBP@MISX	БСП ап
+CBOM@MISX	МКБ ао
+CHGZ@MISX	РН-ЗапСиб
+CHKZ@MISX	ЧКПЗ ао
+CHMF@MISX	СевСт-ао
+CHMK@MISX	ЧМК ао
+CNTL@MISX	Телеграф
+CNTLP@MISX	Телеграф-п
+DIOD@MISX	ЗаводДИОД
+DVEC@MISX	ДЭК ао
+DZRD@MISX	ДонскЗР
+DZRDP@MISX	ДонскЗР п
+EELT@MISX	ЕвроЭлтех
+ENPG@MISX	ЭН+ГРУП ао
+ETLN@MISX	ЭталонГруп
+FEES@MISX	Россети
+FESH@MISX	ДВМП ао
+FLOT@MISX	Совкомфлот
+GAZA@MISX	ГАЗ ао
+GAZAP@MISX	ГАЗ ап
+GAZC@MISX	ГАЗКОН-ао
+GAZP@MISX	ГАЗПРОМ ао
+GAZS@MISX	ГАЗ-сервис
+GAZT@MISX	ГАЗ-Тек ао
+GCHE@MISX	ЧеркизГ-ао
+GEMA@MISX	iММЦБ ао
+GEMC@MISX	МКПАО ЮМГ
+GMKN@MISX	ГМКНорНик
+GTRK@MISX	ГТМ ао
+HIMCP@MISX	Химпром ап
+HYDR@MISX	РусГидро
+IGST@MISX	Ижсталь2ао
+IGSTP@MISX	Ижсталь ап
+IRAO@MISX	ИнтерРАОао
+IRKT@MISX	Яковлев-3
+JNOS@MISX	Славн-ЯНОС
+JNOSP@MISX	Слав-ЯНОСп
+KAZT@MISX	Куйбазот
+KAZTP@MISX	Куйбазот-п
+KBSB@MISX	ТНСэКубань
+KCHE@MISX	КамчатЭ ао
+KCHEP@MISX	КамчатЭ ап
+KGKC@MISX	КурганГКао
+KGKCP@MISX	КурганГКап
+KLSB@MISX	КалужскСК
+KMAZ@MISX	КАМАЗ
+KMEZ@MISX	КМЗ
+KOGK@MISX	КоршГОК ао
+KRKN@MISX	СаратНПЗ
+KRKNP@MISX	СаратНПЗ-п
+KRKOP@MISX	ТКЗКК ап
+KROT@MISX	КрасОкт-ао
+KROTP@MISX	КрасОкт-1п
+KRSB@MISX	Красэсб ао
+KRSBP@MISX	Красэсб ап
+KUZB@MISX	КузнецкийБ
+KZOS@MISX	ОргСинт ао
+KZOSP@MISX	ОргСинт ап
+LIFE@MISX	Фармсинтез
+LKOH@MISX	ЛУКОЙЛ
+LNZL@MISX	Лензолото
+LNZLP@MISX	Лензол. ап
+LPSB@MISX	ЛЭСК ао
+LSNG@MISX	РСетиЛЭ
+LSNGP@MISX	РСетиЛЭ-п
+LSRG@MISX	ЛСР ао
+LVHK@MISX	Левенгук
+MAGE@MISX	МагадЭн ао
+MAGEP@MISX	МагадЭн ап
+MAGN@MISX	ММК
+MDMG@MISX	MDMG-ао
+MFGS@MISX	Мегион-ао
+MFGSP@MISX	Мегион-ап
+MGNT@MISX	Магнит ао
+MGNZ@MISX	СМЗ-ао
+MGTS@MISX	МГТС-5ао
+MGTSP@MISX	МГТС-4ап
+MISB@MISX	ТНСэнМарЭл
+MISBP@MISX	ТНСэМаЭл-п
+MOEX@MISX	МосБиржа
+MRKC@MISX	РоссЦентр
+MRKK@MISX	Россети СК
+MRKP@MISX	РСетиЦП ао
+MRKS@MISX	РсетСиб ао
+MRKU@MISX	Россети Ур
+MRKV@MISX	РсетВол ао
+MRKY@MISX	РоссЮг ао
+MRKZ@MISX	РСетиСЗ ао
+MRSB@MISX	МордЭнСб
+MSNG@MISX	+МосЭнерго
+MSRS@MISX	РСетиМР ао
+MSTT@MISX	Мостотрест
+MTLR@MISX	Мечел ао
+MTLRP@MISX	Мечел ап
+MTSS@MISX	МТС-ао
+MVID@MISX	М.видео
+NAUK@MISX	iНПОНаука
+NFAZ@MISX	НЕФАЗ
+NKHP@MISX	НКХП ао
+NKNC@MISX	НКНХ ао
+NKNCP@MISX	НКНХ ап
+NKSH@MISX	Нижкамшина
+NLMK@MISX	НЛМК ао
+NMTP@MISX	НМТП ао
+NNSB@MISX	ТНСэнНН ао
+NNSBP@MISX	ТНСэнНН ап
+NSVZ@MISX	iНаукаСвяз
+NVTK@MISX	Новатэк ао
+OGKB@MISX	ОГК-2 ао
+OKEY@MISX	OKEY-гдр
+OMZZP@MISX	ОМЗ-ап
+OZON@MISX	Озон
+PAZA@MISX	ПавлАвт ао
+PHOR@MISX	ФосАгро ао
+PIKK@MISX	ПИК ао
+PLZL@MISX	Полюс
+PMSB@MISX	ПермьЭнСб
+PMSBP@MISX	ПермьЭнС-п
+PRMB@MISX	Приморье
+QIWI@MISX	iNanduQPLC
+RASP@MISX	Распадская
+RBCM@MISX	ГК РБК ао
+RDRB@MISX	РДБанк ао
+RGSS@MISX	РГС СК ао
+RKKE@MISX	ЭнергияРКК
+RNFT@MISX	РуссНфт ао
+ROLO@MISX	Русолово
+ROSN@MISX	Роснефть
+ROST@MISX	РОСИНТЕРао
+RTGZ@MISX	ГР Ростов
+RTKM@MISX	Ростел -ао
+RTKMP@MISX	Ростел -ап
+RTSB@MISX	ТНСэнРст
+RTSBP@MISX	ТНСэнРст-п
+RUAL@MISX	РУСАЛ ао
+RUSI@MISX	ИКРУСС-ИНВ
+RZSB@MISX	РязЭнСб
+SAGO@MISX	СамарЭн-ао
+SAGOP@MISX	СамарЭн-ап
+SARE@MISX	СаратЭн-ао
+SAREP@MISX	СаратЭн-ап
+SBER@MISX	Сбербанк
+SBERP@MISX	Сбербанк-п
+SELG@MISX	Селигдар
+SFIN@MISX	ЭсЭфАй ао
+SGZH@MISX	Сегежа
+SIBN@MISX	Газпрнефть
+SLEN@MISX	Сахэнер ао
+SMLT@MISX	Самолет ао
+SNGS@MISX	Сургнфгз
+SNGSP@MISX	Сургнфгз-п
+STSB@MISX	СтаврЭнСб
+STSBP@MISX	СтаврЭнСбп
+SVAV@MISX	СОЛЛЕРС
+TASB@MISX	ТамбЭнСб
+TASBP@MISX	ТамбЭнСб-п
+TATN@MISX	Татнфт 3ао
+TATNP@MISX	Татнфт 3ап
+TGKA@MISX	ТГК-1
+TGKB@MISX	ТГК-2
+TGKBP@MISX	ТГК-2 ап
+TGKN@MISX	ТГК-14
+TNSE@MISX	ТНСэнрг ао
+TORS@MISX	РСТомск ао
+TORSP@MISX	РСТомск ап
+TRMK@MISX	ТМК ао
+TRNFP@MISX	Транснф ап
+TTLK@MISX	Таттел. ао
+TUZA@MISX	ТЗА ао
+UKUZ@MISX	ЮжКузб. ао
+UNAC@MISX	iАвиастКао
+UNKL@MISX	ЮУНК ао
+UPRO@MISX	Юнипро ао
+URKZ@MISX	УрКузница
+USBN@MISX	УралСиб ао
+UTAR@MISX	ЮТэйр ао
+UWGN@MISX	ОВК ао
+VGSB@MISX	ВолгЭнСб
+VGSBP@MISX	ВолгЭнСб-п
+VJGZ@MISX	Варьеган
+VJGZP@MISX	Варьеган-п
+VLHZ@MISX	ВХЗ-ао
+VRSB@MISX	ТНСэнВорон
+VRSBP@MISX	ТНСэнВор-п
+VSMO@MISX	ВСМПО-АВСМ
+VSYD@MISX	ВыбСудЗ ао
+VSYDP@MISX	ВыбСудЗ ап
+VTBR@MISX	ВТБ ао
+WTCM@MISX	ЦМТ ао
+WTCMP@MISX	ЦМТ ап
+YAKG@MISX	ЯТЭК ао
+YKEN@MISX	Якутскэнрг
+YKENP@MISX	Якутскэн-п
+YRSB@MISX	ТНСэнЯр
+YRSBP@MISX	ТНСэнЯр-п
+ZILL@MISX	ЗИЛ ао
+ZVEZ@MISX	ЗВЕЗДА ао

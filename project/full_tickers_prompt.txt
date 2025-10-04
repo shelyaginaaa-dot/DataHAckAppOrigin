@@ -1,0 +1,336 @@
+ПОЛНЫЙ СПИСОК ИНСТРУМЕНТОВ FINAM API:
+==================================================
+
+ВСЕГО ИНСТРУМЕНТОВ: 8489
+АКЦИЙ НА МОСКОВСКОЙ БИРЖЕ (MISX): 215
+ДРУГИХ ИНСТРУМЕНТОВ: 8211
+
+РОССИЙСКИЕ АКЦИИ (EQUITIES@MISX):
+----------------------------------------
+- ABRD@MISX - АбрауДюрсо
+- AFKS@MISX - Система ао
+- AFLT@MISX - Аэрофлот
+- AKRN@MISX - Акрон
+- ALRS@MISX - АЛРОСА ао
+- AMEZ@MISX - АшинскийМЗ
+- APTK@MISX - Аптеки36и6
+- AQUA@MISX - ИНАРКТИКА
+- ARSA@MISX - Арсагера
+- ASSB@MISX - АстрЭнСб
+- AVAN@MISX - Авангрд-ао
+- BANE@MISX - Башнефт ао
+- BANEP@MISX - Башнефт ап
+- BELU@MISX - НоваБев ао
+- BISVP@MISX - БашИнСв ап
+- BLNG@MISX - Белон ао
+- BRZL@MISX - БурЗолото
+- BSPB@MISX - БСП ао
+- BSPBP@MISX - БСП ап
+- CBOM@MISX - МКБ ао
+- CHGZ@MISX - РН-ЗапСиб
+- CHKZ@MISX - ЧКПЗ ао
+- CHMF@MISX - СевСт-ао
+- CHMK@MISX - ЧМК ао
+- CNTL@MISX - Телеграф
+- CNTLP@MISX - Телеграф-п
+- DIOD@MISX - ЗаводДИОД
+- DVEC@MISX - ДЭК ао
+- DZRD@MISX - ДонскЗР
+- DZRDP@MISX - ДонскЗР п
+- EELT@MISX - ЕвроЭлтех
+- ENPG@MISX - ЭН+ГРУП ао
+- ETLN@MISX - ЭталонГруп
+- FEES@MISX - Россети
+- FESH@MISX - ДВМП ао
+- FLOT@MISX - Совкомфлот
+- GAZA@MISX - ГАЗ ао
+- GAZAP@MISX - ГАЗ ап
+- GAZC@MISX - ГАЗКОН-ао
+- GAZP@MISX - ГАЗПРОМ ао
+- GAZS@MISX - ГАЗ-сервис
+- GAZT@MISX - ГАЗ-Тек ао
+- GCHE@MISX - ЧеркизГ-ао
+- GEMA@MISX - iММЦБ ао
+- GEMC@MISX - МКПАО ЮМГ
+- GMKN@MISX - ГМКНорНик
+- GTRK@MISX - ГТМ ао
+- HIMCP@MISX - Химпром ап
+- HYDR@MISX - РусГидро
+- IGST@MISX - Ижсталь2ао
+- IGSTP@MISX - Ижсталь ап
+- IRAO@MISX - ИнтерРАОао
+- IRKT@MISX - Яковлев-3
+- JNOS@MISX - Славн-ЯНОС
+- JNOSP@MISX - Слав-ЯНОСп
+- KAZT@MISX - Куйбазот
+- KAZTP@MISX - Куйбазот-п
+- KBSB@MISX - ТНСэКубань
+- KCHE@MISX - КамчатЭ ао
+- KCHEP@MISX - КамчатЭ ап
+- KGKC@MISX - КурганГКао
+- KGKCP@MISX - КурганГКап
+- KLSB@MISX - КалужскСК
+- KMAZ@MISX - КАМАЗ
+- KMEZ@MISX - КМЗ
+- KOGK@MISX - КоршГОК ао
+- KRKN@MISX - СаратНПЗ
+- KRKNP@MISX - СаратНПЗ-п
+- KRKOP@MISX - ТКЗКК ап
+- KROT@MISX - КрасОкт-ао
+- KROTP@MISX - КрасОкт-1п
+- KRSB@MISX - Красэсб ао
+- KRSBP@MISX - Красэсб ап
+- KUZB@MISX - КузнецкийБ
+- KZOS@MISX - ОргСинт ао
+- KZOSP@MISX - ОргСинт ап
+- LIFE@MISX - Фармсинтез
+- LKOH@MISX - ЛУКОЙЛ
+- LNZL@MISX - Лензолото
+- LNZLP@MISX - Лензол. ап
+- LPSB@MISX - ЛЭСК ао
+- LSNG@MISX - РСетиЛЭ
+- LSNGP@MISX - РСетиЛЭ-п
+- LSRG@MISX - ЛСР ао
+- LVHK@MISX - Левенгук
+- MAGE@MISX - МагадЭн ао
+- MAGEP@MISX - МагадЭн ап
+- MAGN@MISX - ММК
+- MDMG@MISX - MDMG-ао
+- MFGS@MISX - Мегион-ао
+- MFGSP@MISX - Мегион-ап
+- MGNT@MISX - Магнит ао
+- MGNZ@MISX - СМЗ-ао
+- MGTS@MISX - МГТС-5ао
+- MGTSP@MISX - МГТС-4ап
+- MISB@MISX - ТНСэнМарЭл
+- MISBP@MISX - ТНСэМаЭл-п
+- MOEX@MISX - МосБиржа
+- MRKC@MISX - РоссЦентр
+- MRKK@MISX - Россети СК
+- MRKP@MISX - РСетиЦП ао
+- MRKS@MISX - РсетСиб ао
+- MRKU@MISX - Россети Ур
+- MRKV@MISX - РсетВол ао
+- MRKY@MISX - РоссЮг ао
+- MRKZ@MISX - РСетиСЗ ао
+- MRSB@MISX - МордЭнСб
+- MSNG@MISX - +МосЭнерго
+- MSRS@MISX - РСетиМР ао
+- MSTT@MISX - Мостотрест
+- MTLR@MISX - Мечел ао
+- MTLRP@MISX - Мечел ап
+- MTSS@MISX - МТС-ао
+- MVID@MISX - М.видео
+- NAUK@MISX - iНПОНаука
+- NFAZ@MISX - НЕФАЗ
+- NKHP@MISX - НКХП ао
+- NKNC@MISX - НКНХ ао
+- NKNCP@MISX - НКНХ ап
+- NKSH@MISX - Нижкамшина
+- NLMK@MISX - НЛМК ао
+- NMTP@MISX - НМТП ао
+- NNSB@MISX - ТНСэнНН ао
+- NNSBP@MISX - ТНСэнНН ап
+- NSVZ@MISX - iНаукаСвяз
+- NVTK@MISX - Новатэк ао
+- OGKB@MISX - ОГК-2 ао
+- OKEY@MISX - OKEY-гдр
+- OMZZP@MISX - ОМЗ-ап
+- OZON@MISX - Озон
+- PAZA@MISX - ПавлАвт ао
+- PHOR@MISX - ФосАгро ао
+- PIKK@MISX - ПИК ао
+- PLZL@MISX - Полюс
+- PMSB@MISX - ПермьЭнСб
+- PMSBP@MISX - ПермьЭнС-п
+- PRMB@MISX - Приморье
+- QIWI@MISX - iNanduQPLC
+- RASP@MISX - Распадская
+- RBCM@MISX - ГК РБК ао
+- RDRB@MISX - РДБанк ао
+- RGSS@MISX - РГС СК ао
+- RKKE@MISX - ЭнергияРКК
+- RNFT@MISX - РуссНфт ао
+- ROLO@MISX - Русолово
+- ROSN@MISX - Роснефть
+- ROST@MISX - РОСИНТЕРао
+- RTGZ@MISX - ГР Ростов
+- RTKM@MISX - Ростел -ао
+- RTKMP@MISX - Ростел -ап
+- RTSB@MISX - ТНСэнРст
+- RTSBP@MISX - ТНСэнРст-п
+- RUAL@MISX - РУСАЛ ао
+- RUSI@MISX - ИКРУСС-ИНВ
+- RZSB@MISX - РязЭнСб
+- SAGO@MISX - СамарЭн-ао
+- SAGOP@MISX - СамарЭн-ап
+- SARE@MISX - СаратЭн-ао
+- SAREP@MISX - СаратЭн-ап
+- SBER@MISX - Сбербанк
+- SBERP@MISX - Сбербанк-п
+- SELG@MISX - Селигдар
+- SFIN@MISX - ЭсЭфАй ао
+- SGZH@MISX - Сегежа
+- SIBN@MISX - Газпрнефть
+- SLEN@MISX - Сахэнер ао
+- SMLT@MISX - Самолет ао
+- SNGS@MISX - Сургнфгз
+- SNGSP@MISX - Сургнфгз-п
+- STSB@MISX - СтаврЭнСб
+- STSBP@MISX - СтаврЭнСбп
+- SVAV@MISX - СОЛЛЕРС
+- TASB@MISX - ТамбЭнСб
+- TASBP@MISX - ТамбЭнСб-п
+- TATN@MISX - Татнфт 3ао
+- TATNP@MISX - Татнфт 3ап
+- TGKA@MISX - ТГК-1
+- TGKB@MISX - ТГК-2
+- TGKBP@MISX - ТГК-2 ап
+- TGKN@MISX - ТГК-14
+- TNSE@MISX - ТНСэнрг ао
+- TORS@MISX - РСТомск ао
+- TORSP@MISX - РСТомск ап
+- TRMK@MISX - ТМК ао
+- TRNFP@MISX - Транснф ап
+- TTLK@MISX - Таттел. ао
+- TUZA@MISX - ТЗА ао
+- UKUZ@MISX - ЮжКузб. ао
+- UNAC@MISX - iАвиастКао
+- UNKL@MISX - ЮУНК ао
+- UPRO@MISX - Юнипро ао
+- URKZ@MISX - УрКузница
+- USBN@MISX - УралСиб ао
+- UTAR@MISX - ЮТэйр ао
+- UWGN@MISX - ОВК ао
+- VGSB@MISX - ВолгЭнСб
+- VGSBP@MISX - ВолгЭнСб-п
+- VJGZ@MISX - Варьеган
+- VJGZP@MISX - Варьеган-п
+- VLHZ@MISX - ВХЗ-ао
+- VRSB@MISX - ТНСэнВорон
+- VRSBP@MISX - ТНСэнВор-п
+- VSMO@MISX - ВСМПО-АВСМ
+- VSYD@MISX - ВыбСудЗ ао
+- VSYDP@MISX - ВыбСудЗ ап
+- VTBR@MISX - ВТБ ао
+- WTCM@MISX - ЦМТ ао
+- WTCMP@MISX - ЦМТ ап
+- YAKG@MISX - ЯТЭК ао
+- YKEN@MISX - Якутскэнрг
+- YKENP@MISX - Якутскэн-п
+- YRSB@MISX - ТНСэнЯр
+- YRSBP@MISX - ТНСэнЯр-п
+- ZILL@MISX - ЗИЛ ао
+- ZVEZ@MISX - ЗВЕЗДА ао
+
+ДРУГИЕ ИНСТРУМЕНТЫ (облигации, фьючерсы, валюта):
+--------------------------------------------------
+- 000001@XSHE - PING AN BANK (EQUITIES)
+- 0001@XHKG - CKH HOLDINGS (EQUITIES)
+- 000100@XSHE - TCL TECH (EQUITIES)
+- 0002@XHKG - CLP HOLDINGS (EQUITIES)
+- 0003@XHKG - HK & CHINA GAS (EQUITIES)
+- 000333@XSHE - MIDEA GROUP (EQUITIES)
+- 000338@XSHE - WEICHAI POWER (EQUITIES)
+- 000400@XSHE - XJ ELECTRIC (EQUITIES)
+- 000423@XSHE - DONG-E E-JIAO (EQUITIES)
+- 000513@XSHE - LIVZON PHARM (EQUITIES)
+- 0006@XHKG - POWER ASSETS (EQUITIES)
+- 000651@XSHE - GREE ELECTRIC (EQUITIES)
+- 000719@XSHE - CENTRAL CN MEDIA (EQUITIES)
+- 000725@XSHE - BOE TECHNOLOGY (EQUITIES)
+- 000786@XSHE - NEW MATERIAL (EQUITIES)
+- 000807@XSHE - YUNNAN ALUMIN (EQUITIES)
+- 000858@XSHE - WULIANGYE (EQUITIES)
+- 000878@XSHE - YUNNAN COPPER (EQUITIES)
+- 000921@XSHE - HISENSE H.A. (EQUITIES)
+- 000951@XSHE - SINOTRUK (EQUITIES)
+- 000997@XSHE - NEWLAND (EQUITIES)
+- 000999@XSHE - CR SANJIU (EQUITIES)
+- 0012@XHKG - HENDERSON LAND (EQUITIES)
+- 0016@XHKG - SHK PPT (EQUITIES)
+- 0020@XHKG - SENSETIME-W (EQUITIES)
+- 002007@XSHE - HUALAN BIOLOG (EQUITIES)
+- 002008@XSHE - HAN'S LASER TECH (EQUITIES)
+- 002027@XSHE - FOCUS MEDIA (EQUITIES)
+- 002028@XSHE - SIEYUAN ELECTRIC (EQUITIES)
+- 002032@XSHE - ZHEJIANG SUPOR (EQUITIES)
+- 002035@XSHE - VATTI CORP (EQUITIES)
+- 002048@XSHE - NINGBO HUAXIANG (EQUITIES)
+- 002050@XSHE - SANHUA (EQUITIES)
+- 002080@XSHE - SINOMA SCIENCE (EQUITIES)
+- 002085@XSHE - WANFENG AUTO (EQUITIES)
+- 002106@XSHE - LAIBAO HI TECH (EQUITIES)
+- 002138@XSHE - SZ SUNLORD ELEC (EQUITIES)
+- 002142@XSHE - BANK OF NINGBO (EQUITIES)
+- 002158@XSHE - SHANGHAI HANBELL (EQUITIES)
+- 002202@XSHE - GOLDWIND (EQUITIES)
+- 002271@XSHE - ORIENTAL YUHONG (EQUITIES)
+- 002311@XSHE - HAID GROUP (EQUITIES)
+- 002352@XSHE - SF HOLDING (EQUITIES)
+- 002353@XSHE - JEREH OILFIELD (EQUITIES)
+- 002372@XSHE - WEIXING NEW MAT (EQUITIES)
+- 002422@XSHE - KELUN PHARM (EQUITIES)
+- 002430@XSHE - HZ OXYGEN (EQUITIES)
+- 002439@XSHE - VENUSTECH (EQUITIES)
+- 002459@XSHE - JA SOLAR (EQUITIES)
+- 002460@XSHE - GANFENG LITHIUM (EQUITIES)
+- 002472@XSHE - ZJ SH DRIVELINE (EQUITIES)
+- 002475@XSHE - LUXSHARE PRECISION (EQUITIES)
+- 002478@XSHE - CHANGBAO STELL (EQUITIES)
+- 002484@XSHE - JIANGHAI CAPACITOR (EQUITIES)
+- 002507@XSHE - FULING ZHACAI (EQUITIES)
+- 002508@XSHE - ROBAM APPLIANCES (EQUITIES)
+- 002517@XSHE - KINGNET NETWORK (EQUITIES)
+- 002555@XSHE - SANQI INTER ENT (EQUITIES)
+- 002557@XSHE - CHACHA (EQUITIES)
+- 002563@XSHE - ZHEJIANG SEMIR (EQUITIES)
+- 002572@XSHE - SUOFEIYA (EQUITIES)
+- 002594@XSHE - BYD (EQUITIES)
+- 002611@XSHE - DONGFANG PRECISN (EQUITIES)
+- 002624@XSHE - PWRD (EQUITIES)
+- 002648@XSHE - STL (EQUITIES)
+- 002690@XSHE - MEYER OPTOELEC (EQUITIES)
+- 002706@XSHE - LIANGXIN ELECTRI (EQUITIES)
+- 002709@XSHE - TINCI MATERIALS (EQUITIES)
+- 002727@XSHE - YIXINTANG PHARM (EQUITIES)
+- 002747@XSHE - ESTUN AUTOMATION (EQUITIES)
+- 002812@XSHE - ENERGY TECH (EQUITIES)
+- 002821@XSHE - ASYMCHEM (EQUITIES)
+- 002831@XSHE - YUTO PACKAGING (EQUITIES)
+- 002837@XSHE - SHZHEN ENVICOOL (EQUITIES)
+- 002850@XSHE - KEDALI (EQUITIES)
+- 002851@XSHE - MEGMEET (EQUITIES)
+- 002930@XSHE - RIVER SMARTER (EQUITIES)
+- 0041@XHKG - GREAT EAGLE H (EQUITIES)
+- 0066@XHKG - MTR CORPORATION (EQUITIES)
+- 0098@XHKG - XINGFA ALUM (EQUITIES)
+- 0101@XHKG - HANG LUNG PPT (EQUITIES)
+- 0107@XHKG - SICHUAN EXPRESS (EQUITIES)
+- 0135@XHKG - KUNLUN ENERGY (EQUITIES)
+- 0144@XHKG - CHINA MER HOLD (EQUITIES)
+- 0151@XHKG - WANT WANT CHINA (EQUITIES)
+- 0168@XHKG - TSINGTAO BREW (EQUITIES)
+- 0175@XHKG - GEELY AUTO (EQUITIES)
+- 0177@XHKG - JIANGSU EXPRESS (EQUITIES)
+- 0189@XHKG - DONGYUE GROUP (EQUITIES)
+- 0219@XHKG - SHUN HO TECH (EQUITIES)
+- 0240@XHKG - BUILD KING HOLD (EQUITIES)
+- 0241@XHKG - ALI HEALTH (EQUITIES)
+- 0267@XHKG - CITIC (EQUITIES)
+- 0288@XHKG - WH GROUP (EQUITIES)
+- 0297@XHKG - SINOFERT (EQUITIES)
+- 0315@XHKG - SMARTONE TELE (EQUITIES)
+- 0316@XHKG - OOIL (EQUITIES)
+- 0323@XHKG - MAANSHAN IRON (EQUITIES)
+- 0337@XHKG - GREENLAND HK (EQUITIES)
+- 0338@XHKG - SHANGHAI PECHEM (EQUITIES)
+... и еще 8111 инструментов
+
+ПРАВИЛА ДЛЯ LLM:
+====================
+1. Используй ТОЛЬКО тикеры из этого списка
+2. Для российских акций используй формат TICKER@MISX
+3. Если пользователь спрашивает про компанию не из списка - сообщи что недоступна
+4. При поиске по названию ищи в списке выше
+5. Популярные тикеры: SBER@MISX, GAZP@MISX, LKOH@MISX, ROSN@MISX

@@ -1,0 +1,28 @@
+{
+  "name": "RSI Mean Reversion",
+  "description": "Покупка при перепроданности, продажа при достижении уровня 50",
+  "rules": [
+    {
+      "action": "buy",
+      "conditions": [
+        {
+          "indicator": "rsi",
+          "period": 14,
+          "operator": "<",
+          "value": 30
+        }
+      ]
+    },
+    {
+      "action": "sell",
+      "conditions": [
+        {
+          "indicator": "rsi",
+          "period": 14,
+          "operator": ">",
+          "value": 50
+        }
+      ]
+    }
+  ]
+}
